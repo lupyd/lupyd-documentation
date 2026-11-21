@@ -1,14 +1,14 @@
 ---
 title: Introduction to Lupyd
-description: Lupyd is a privacy-first platform that unifies secure messaging, social content, and business discovery for individuals and organisations.
+description: Lupyd is a workspace for teams and communities, with channels, calls, files and roles, where messages and files are end-to-end encrypted.
 template: splash
 hero:
-  tagline: A privacy-first platform for communication, content, and business — built on end-to-end encryption.
+  tagline: A workspace for teams and communities. Messages and files are end-to-end encrypted, so only your members can read them.
   image:
     file: ../../assets/logo.svg
   actions:
     - text: Get started
-      link: /getting-started/installation/
+      link: /getting-started/quick-start/
       icon: right-arrow
     - text: Developer docs
       link: /developers/
@@ -17,29 +17,29 @@ hero:
 
 import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
 
-**Lupyd** is a unified digital platform for individuals and businesses that combines
-communication, content, and cloud-driven services. It bridges social interaction and
-professional engagement so people can create, connect, and collaborate in a secure
-environment.
+**Lupyd** is a workspace for teams and communities: organised channels, voice and video
+calls with screen sharing, files, direct messages and roles you design yourself, in one
+place. Messages and files are end-to-end encrypted on your devices, so Lupyd's servers
+relay ciphertext and cannot read what your members say.
 
-At its core, Lupyd puts privacy and trust first. Conversations are protected with
-end-to-end encryption, so messages stay strictly between their intended participants.
-Unlike platforms that monetise user data, Lupyd never sells personal information.
+The fastest way to try it is in the browser at [app.lupyd.com](https://app.lupyd.com):
+nothing to install.
 
 <CardGrid>
-	<Card title="Secure messaging" icon="approve-check">
-		One-to-one chats use the Signal protocol and group chats use
-		[MLS](/developers/firefly/encryption/) — both end-to-end encrypted.
+	<Card title="End-to-end encrypted messages and files" icon="approve-check">
+		Direct messages use the Signal Protocol and groups use
+		[MLS](/developers/firefly/encryption/). Keys stay on your devices.
 	</Card>
-	<Card title="Social content" icon="pencil">
-		Publish posts, follow creators, vote, and discover trends without your data
-		being sold.
+	<Card title="Channels and roles" icon="list-format">
+		Text, voice and announcement channels, public or private. Create any role with any
+		combination of permissions.
 	</Card>
-	<Card title="Business discovery" icon="puzzle">
-		Businesses showcase services and connect with audiences organically.
+	<Card title="Calls and screen sharing" icon="rocket">
+		Voice and video calls with screen sharing and push-to-talk. One-to-one calls are
+		encrypted between the two devices; group-call end-to-end encryption is in progress.
 	</Card>
 	<Card title="Every platform" icon="laptop">
-		Android, iOS, Windows, Linux, macOS, and the web — one consistent experience.
+		Web, macOS, Windows, Linux and Android. iOS is in beta on TestFlight.
 	</Card>
 </CardGrid>
 
@@ -57,13 +57,13 @@ Unlike platforms that monetise user data, Lupyd never sells personal information
 		href="/introduction/what-is-lupyd/"
 	/>
 	<LinkCard
-		title="Install Lupyd"
-		description="Get the app on your phone or desktop in under a minute."
-		href="/getting-started/installation/"
+		title="Quick start"
+		description="Create a group in the browser and invite your members."
+		href="/getting-started/quick-start/"
 	/>
 	<LinkCard
 		title="Explore core features"
-		description="Messaging, groups, content, and privacy controls."
+		description="Channels, calls, roles, search and privacy controls."
 		href="/guides/features/"
 	/>
 	<LinkCard

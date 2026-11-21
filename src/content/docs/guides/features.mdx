@@ -1,41 +1,50 @@
 ---
 title: Core features
-description: An overview of Lupyd's messaging, content, storage, business, and privacy features.
+description: An overview of Lupyd's channels, calls, roles, search, encryption and platforms.
 sidebar:
   order: 1
 ---
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-Lupyd brings communication, content, and business interaction together in a single
-secure ecosystem.
+Lupyd gives a team or community one organised place for its conversations, calls and
+files, with messages and files end-to-end encrypted by default.
 
 <CardGrid>
-	<Card title="Secure messaging" icon="approve-check">
-		Conversations are end-to-end encrypted so that only the intended recipients can
-		read them. See [Group chats](/guides/group-chats/).
+	<Card title="Channels" icon="list-format">
+		Text, voice and announcement channels, public to the whole group or private. See
+		[Group chats](/guides/group-chats/).
 	</Card>
-	<Card title="Social content" icon="open-book">
-		Create, share, and explore posts. Follow creators, vote on posts, and discover
-		trends through hashtags.
+	<Card title="Roles you design" icon="setting">
+		No fixed admin or moderator. Create any named role with any combination of
+		permissions and assign it to anyone.
 	</Card>
-	<Card title="Creation and engagement" icon="pencil">
-		Publish posts, media, and updates and interact with your community — without
-		algorithmic manipulation of personal data.
+	<Card title="End-to-end encrypted messages and files" icon="approve-check">
+		The Signal Protocol for direct messages, MLS (RFC 9420) for groups, and AES for files,
+		attachments and chat backups. Keys stay on your devices.
 	</Card>
-	<Card title="Cloud storage" icon="document">
-		Store, retrieve, and sync your content securely across devices.
+	<Card title="Calls and screen sharing" icon="rocket">
+		Voice and video calls with screen sharing, push-to-talk and call shortcuts. One-to-one
+		calls are encrypted between the two devices; group calls are not end-to-end encrypted
+		yet.
 	</Card>
-	<Card title="Business integration (B2B and B2C)" icon="puzzle">
-		Organisations showcase services, reach audiences, and build trusted relationships.
+	<Card title="On-device search" icon="magnifier">
+		Full-text search runs against a local index on your device, so your queries never
+		leave it.
 	</Card>
-	<Card title="Business discovery" icon="magnifier">
-		Find verified businesses, services, and opportunities in one place.
+	<Card title="@mentions and direct messages" icon="comment">
+		Mention people with suggestions as you type, and message anyone privately.
 	</Card>
-	<Card title="Privacy-first architecture" icon="warning">
-		No personal data is sold, and user control is central to every interaction.
+	<Card title="AI agents" icon="puzzle">
+		Add an AI agent to a chat through MCP. It joins like any member and its role decides
+		what it can do. See [Agents and bots](/guides/agents-and-bots/).
 	</Card>
-	<Card title="Cross-platform" icon="laptop">
-		A consistent experience across mobile, desktop, and web, with real-time sync.
+	<Card title="Every device" icon="laptop">
+		Web, macOS, Windows, Linux and Android, with the iOS beta on TestFlight. Up to five
+		devices per account stay in sync, end-to-end encrypted.
+	</Card>
+	<Card title="No ads, no tracking" icon="warning">
+		No ads, no tracking and no telemetry. Encrypted chat backups are available, and if
+		Lupyd ever shuts down, every workspace gets at least 90 days' notice.
 	</Card>
 </CardGrid>

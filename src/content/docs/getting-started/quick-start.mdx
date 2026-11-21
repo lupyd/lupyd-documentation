@@ -1,55 +1,51 @@
 ---
 title: Quick start
-description: Set up a profile, publish your first post, and grow an audience on Lupyd.
+description: Open Lupyd in your browser, create a group with channels and roles, and invite your members.
 sidebar:
   order: 2
 ---
 
 import { Steps, Aside } from '@astrojs/starlight/components';
 
-Start building your presence on Lupyd in minutes: set up, publish, and go live.
+You can have your team or community talking on Lupyd in a few minutes, without installing
+anything. In the app, a workspace is called a **group**.
 
-## Build and launch
+## Create your group
 
 <Steps>
 
-1. **Create your profile.** Add essentials such as your name, category, and contact
-   information. Your profile is your storefront on Lupyd.
-2. **Set up your identity.** Add a clear profile photo, a short bio, and the right
-   category so people instantly understand what you offer.
-3. **Publish your first post.** Introduce yourself, your business, product, or service.
-   Keep it simple, clear, and visually engaging.
-4. **Customise your presence.** Keep visuals and branding consistent to build trust and
-   recognition.
-5. **Create your offer.** Highlight what you provide — products, services, or
-   experiences — and make it easy to act on.
-6. **Go live.** Your profile can now be discovered, and people can engage with it.
-7. **Connect and expand.** Add external links and contact options so people can reach
-   you beyond Lupyd.
-8. **Track early activity.** Watch how people interact with your profile and use what
-   you learn to plan your next steps.
+1. **Open [app.lupyd.com](https://app.lupyd.com)** in a normal (not private) browser
+   window and sign in with Google, Apple, or your email (password or an emailed sign-in
+   link). Your encryption keys are created on this device, and a private window forgets
+   them when it closes.
+2. **Create a group.** Go to **Groups** and choose **Create New Group**. Give it a name, a
+   short description and, if you like, an avatar.
+3. **Add channels.** Create text channels for conversations, voice channels for calls,
+   and announcement channels for updates. Each channel can be public to the whole group or
+   private.
+4. **Set up roles.** Lupyd has no fixed admin or moderator roles. Create the roles your
+   group needs (for example *core team*, *volunteers*, *members*), choose what each one may
+   do, and assign them.
+5. **Invite your members.** Open **Group Settings**, go to **Invite Link**, choose
+   **Generate Secret Invite Link**, then copy or share it. Share it only where your members
+   will see it; you can regenerate it at any time. You can also add people by username.
 
 </Steps>
 
-## Grow your audience
+Members open the link in their browser and join from there. They can also use the desktop
+apps (macOS, Windows, Linux), Android, or the iOS beta on TestFlight. See
+[Installation](/getting-started/installation/).
 
-| Strategy | What to do |
-| --- | --- |
-| Get discovered | Use relevant categories and [hashtags](/guides/features/), clear titles, and engaging visuals. |
-| Post with purpose | Give every post a goal — attract, inform, or convert. |
-| Hook attention fast | Lead with strong visuals, short captions, and a clear message. |
-| Stay consistent | Post regularly so your profile stays active and familiar. |
-| Engage actively | Reply to comments and take part in conversations. |
-| Learn what works | Repeat the formats that perform best. |
-| Collaborate | Partner with other creators or businesses to reach new audiences. |
-| Share beyond Lupyd | Promote your profile on other platforms. |
-| Optimise continuously | Refine your profile and content based on feedback. |
+## What is encrypted
 
-<Aside type="caution" title="Common mistakes">
-	- Posting without a clear goal
-	- Ignoring audience interaction
-	- Inconsistent activity
-	- Low-quality visuals
+- **Messages and files** in channels and direct messages are end-to-end encrypted: groups
+  use [MLS](/developers/firefly/encryption/), direct messages use the Signal Protocol. Our
+  servers relay ciphertext and cannot read them.
+- **Search** runs on your device against a local index; your queries never leave it.
+- **Calls:** one-to-one calls are encrypted between the two devices. Group calls (voice
+  channels) are not end-to-end encrypted yet; that work is in progress.
+
+<Aside type="tip" title="Moving a community or team?">
+	The first 100 teams get the Pro plan free for a year, and our team can help you set up
+	your channels and roles. Write to [contact@lupyd.com](mailto:contact@lupyd.com).
 </Aside>
-
-Growth is ongoing: experiment, adapt, and keep improving.
